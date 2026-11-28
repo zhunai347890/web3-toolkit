@@ -15,9 +15,9 @@ This repository is the entry point for the tooling index. Each tool has its own 
 
 | Repository | Purpose | Status |
 | --- | --- | --- |
-| [faucet-claimer](https://github.com/zhunai347890/faucet-claimer) | Testnet faucet claiming framework | active |
+| [faucet-claimer](https://github.com/zhunai347890/faucet-claimer) | Testnet faucet integration framework | active |
 | [onchain-interactor](https://github.com/zhunai347890/onchain-interactor) | Authorized onchain interaction task queue | active |
-| [airdrop-tracker](https://github.com/zhunai347890/airdrop-tracker) | Airdrop eligibility and reward history | active |
+| [airdrop-tracker](https://github.com/zhunai347890/airdrop-tracker) | Public onchain campaign research journal | active |
 | [bridge-monitor](https://github.com/zhunai347890/bridge-monitor) | Cross-chain bridge status monitoring | active |
 | [defi-automation](https://github.com/zhunai347890/defi-automation) | DeFi strategy automation framework | active |
 | flashloan-lab | Flash loan simulation and research | planned - local scaffolding ready, repo creation rate-limited |

@@ -20,9 +20,9 @@ This repository is the entry point for the tooling index. Each tool has its own 
 | [airdrop-tracker](https://github.com/zhunai347890/airdrop-tracker) | Airdrop eligibility and reward history | active |
 | [bridge-monitor](https://github.com/zhunai347890/bridge-monitor) | Cross-chain bridge status monitoring | active |
 | [defi-automation](https://github.com/zhunai347890/defi-automation) | DeFi strategy automation framework | active |
-| [flashloan-lab](https://github.com/zhunai347890/flashloan-lab) | Flash loan simulation and research | active |
+| flashloan-lab | Flash loan simulation and research | planned - local scaffolding ready, repo creation rate-limited |
 | [wallet-toolkit](https://github.com/zhunai347890/wallet-toolkit) | Read-only wallet address analytics | active |
-| [gas-guardian](https://github.com/zhunai347890/gas-guardian) | Gas sampling and cost optimization | active |
+| gas-guardian | Gas sampling and cost optimization | planned - local scaffolding ready, repo creation rate-limited |
 | [rpc-healthcheck](https://github.com/zhunai347890/rpc-healthcheck) | Multi-chain RPC health checks | active |
 
 ## Principles

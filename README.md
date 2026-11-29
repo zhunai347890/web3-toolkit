@@ -25,6 +25,9 @@ This repository is the entry point for the tooling index. Each tool has its own 
 | gas-guardian | Gas sampling and cost optimization | planned - local scaffolding ready, repo creation rate-limited |
 | [rpc-healthcheck](https://github.com/zhunai347890/rpc-healthcheck) | Multi-chain RPC health checks | active |
 
+## Curated resources
+- [免费开发者资源精选（中文）](docs/FREE-TIERS-CN.md) — curated free tiers for RPC monitoring, AI experiments, tunneling, databases and dev utilities, distilled from [free-for-dev](https://github.com/ripienaar/free-for-dev). Compliance-first: no bulk account farming, no mining, no ToS evasion.
+
 ## Principles
 1. **Testnet first.** Every tool defaults to dry-run or testnet.
 2. **No custody.** No tool asks for a private key or mnemonic.

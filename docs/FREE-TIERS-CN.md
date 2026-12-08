@@ -23,12 +23,14 @@
 
 | 厂商 | 关键免费额度 |
 | --- | --- |
-| [Oracle Cloud](https://www.oracle.com/cloud/free/) | **2 台 AMD VM（各 1/8 OCPU + 1GB）+ 4 核 ARM / 24GB 内存**（可拆 2 台）+ 200GB 块存储 + 对象存储 10GB + 2 个数据库各 20GB + **每月 10TB 出网流量**。闲置实例会被回收。公认最香，常被忽略。 |
+| [Oracle Cloud](https://www.oracle.com/cloud/free/) | 2 台 AMD VM（VM.Standard.E2.1.Micro，各 1/8 OCPU + 1GB）+ Arm A1 每月 1,500 OCPU·时 / 9,000 GB·时（Always Free 约合 2 OCPU + 12GB 内存，可建 1–2 台）；200GB 块存储（含引导盘，实例台数受此约束）+ 20GB 对象/归档存储 + 2 个 Autonomous AI 数据库 + 每月 10TB 出网。仅限主区域，低利用率实例 7 天可能被回收。详见 [Oracle Always Free 官方文档](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)（2026-12-08 核验）。 |
 | [Google Cloud](https://cloud.google.com/free) | Cloud Run 每月 200 万次请求；Cloud Functions 每月 200 万次；BigQuery 每月 1TB 查询 + 10GB 存储；Cloud Shell 每周 60 小时（5GB 持久盘）；e2-micro 1 台；Cloud Build 每天 120 分钟。 |
 | [AWS](https://aws.amazon.com/free/) | Lambda 每月 100 万次请求；CloudFront 每月 1TB 出网 + 1000 万 HTTP 请求；DynamoDB 25GB；SQS/SNS 各 100 万次。 |
 | [Azure](https://azure.microsoft.com/free/) | Functions 每月 100 万次；App Service 10 个应用（60 CPU 分钟/天）；Azure DevOps 5 用户 + 无限私有库；Static Web Apps 免费 SSL + 自定义域名；Cosmos DB 25GB。 |
 | [Cloudflare](https://www.cloudflare.com/) | 无限域名免费 DNS + CDN + SSL + DDoS 防护；**Workers 每天 10 万次请求**；Workers KV 每天 10 万次读；R2 每月 10GB；D1 每天 500 万行读；Pages 每月 500 次构建；TURN 每月 1TB 出网。 |
 | [IBM Cloud](https://www.ibm.com/cloud/free/) | Cloudant 1GB；API Connect 每月 5 万次调用；Log Analysis 每天 500MB。 |
+
+> 核验说明（2026-12-08）：Oracle 条目按官方文档修正 —— Arm A1 免费额度为每月 1,500 OCPU·时 / 9,000 GB·时（约 2 OCPU + 12GB 内存，1–2 台），对象/归档存储共 20GB；此前“4 核 / 24GB、对象存储 10GB”的说法已过时。其他条目仍源自上游清单，额度请以厂商官网为准。
 
 ## 二、AI 算力与模型（对应本项目 AI 实验方向）
 

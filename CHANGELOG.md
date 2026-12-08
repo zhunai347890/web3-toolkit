@@ -3,6 +3,16 @@
 All notable changes to this project are documented here.
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) style.
 
+## [0.2.1] - 2026-12-08
+
+### Fixed
+- `docs/FREE-TIERS-CN.md`: corrected Oracle Cloud Always Free figures against official OCI docs (Arm A1 1,500 OCPU-hours / 9,000 GB-hours monthly, about 2 OCPU + 12GB memory in 1-2 instances; 20GB object/archive storage, not 10GB; home-region and idle-reclamation notes). The earlier 4 OCPU / 24GB claim was stale.
+- Corrected the 0.1.0 note that claimed unit tests existed in this docs-only repository.
+
+### Added
+- `SECURITY.md`, fixing the broken link in README.
+- `tests/test_free_tiers_doc.py`: checks Markdown link structure and guards the corrected Oracle figures against regressions.
+
 ## [0.2.0] - 2026-11-29
 
 ### Added
@@ -16,7 +26,7 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) st
 - Core framework skeleton with dry-run default.
 - Example configuration and `.env.example`.
 - MIT license and `.gitignore`.
-- Unit tests for the core data model and dry-run behavior.
+- Documentation-only skeleton; no executable code or tests in this release.
 
 ### Notes
 - No network adapter, no signing code, no private key handling.

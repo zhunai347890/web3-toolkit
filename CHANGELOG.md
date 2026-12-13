@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) style.
 
+## [0.2.2] - 2026-12-13
+
+### Added
+- `docs/SUPPORT.md` with validated public onchain receiving addresses (BTC Taproot, TRON TRC20, EVM multi-chain, Solana) and network-matching safety notes.
+- `.github/FUNDING.yml` pointing the repository Sponsor button to the support page — no third-party payment processor or identity check.
+- `tests/test_support.py`: checksum regression tests for all four addresses and the funding link.
+
 ## [0.2.1] - 2026-12-08
 
 ### Fixed

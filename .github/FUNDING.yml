@@ -1,0 +1,4 @@
+# Sponsor button configuration.
+# The custom link points to the onchain support page; no third-party
+# payment processor or identity verification is involved.
+custom: ["https://github.com/zhunai347890/web3-toolkit/blob/main/docs/SUPPORT.md"]

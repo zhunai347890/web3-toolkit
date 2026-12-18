@@ -48,6 +48,26 @@ class DocsTest(unittest.TestCase):
         for stale in ("4 核 ARM", "24GB 内存", "对象存储 10GB"):
             self.assertNotIn(stale, row, stale)
 
+    def test_gemini_free_tier_limits_are_current(self):
+        """Gemma 4 has a 16k input-token/min cap that was once missing."""
+        row = next(
+            line for line in self.guide.splitlines()
+            if line.startswith("- [Google AI Studio]")
+        )
+        for expected in (
+            "Gemini 3.5 Flash",
+            "Gemini 3 Flash",
+            "Gemma 4",
+            "25 万输入 token/分钟",
+            "1.6 万输入 token/分钟",
+        ):
+            self.assertIn(expected, row, expected)
+
+    def test_upstream_star_snapshot_is_current(self):
+        """Upstream star count snapshot must not silently go stale."""
+        self.assertIn("145k+ stars", self.guide)
+        self.assertNotIn("144k+ stars", self.guide)
+
     def test_security_link_resolves(self):
         readme = README.read_text(encoding="utf-8")
         self.assertIn("[SECURITY.md](SECURITY.md)", readme)

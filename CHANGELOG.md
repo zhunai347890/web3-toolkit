@@ -3,6 +3,15 @@
 All notable changes to this project are documented here.
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) style.
 
+## [0.2.3] - 2026-12-18
+
+### Fixed
+- `docs/FREE-TIERS-CN.md`: added the missing 16k input-tokens/minute cap for Google AI Studio's Gemma 4 free tier, matching the upstream free-for-dev entry (previously only request counts were listed, which overstated generation capacity for long-context use).
+- Refreshed the upstream star-count snapshot to 145k+ (GitHub API: 145,855) and recorded the 2026-12-18 link recheck (61/61 links reachable; the one 429 was rate limiting, not a dead link).
+
+### Added
+- Two regression tests in `tests/test_docs.py` guarding the Gemini/Gemma free-tier limits and the upstream star snapshot against silent regressions.
+
 ## [0.2.2] - 2026-12-13
 
 ### Added

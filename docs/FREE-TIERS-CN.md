@@ -1,8 +1,8 @@
 # 免费开发者资源精选（中文）
 
 > 面向链上开发、RPC 监控、AI 实验与自动化研究的**免费层**速查表。
-> 数据来源：[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（144k+ stars，1600+ 贡献者，57 大类）。
-> 整理日期：2026-11-29。免费额度会随时调整，**接入前请以厂商官网为准**。
+> 数据来源：[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（145k+ stars，1600+ 贡献者，57 大类）。
+> 整理日期：2026-11-29；最近核验：2026-12-18（链接连通性复查，61 个链接全部可达）。免费额度会随时调整，**接入前请以厂商官网为准**。
 
 ## 入选口径（沿用上游规则）
 
@@ -31,10 +31,12 @@
 | [IBM Cloud](https://www.ibm.com/cloud/free/) | Cloudant 1GB；API Connect 每月 5 万次调用；Log Analysis 每天 500MB。 |
 
 > 核验说明（2026-12-08）：Oracle 条目按官方文档修正 —— Arm A1 免费额度为每月 1,500 OCPU·时 / 9,000 GB·时（约 2 OCPU + 12GB 内存，1–2 台），对象/归档存储共 20GB；此前“4 核 / 24GB、对象存储 10GB”的说法已过时。其他条目仍源自上游清单，额度请以厂商官网为准。
+>
+> 核验说明（2026-12-18）：Google AI Studio 的 Gemma 4 免费层补齐上游明确标注的 1.6 万输入 token/分钟上限（此前只列请求频次，易误判生成能力）；上游 star 数快照更新为 145k+（API 实测 145,855）。isitdownstatus.com 探测返回 429 属限流而非失效，链接可达。
 
 ## 二、AI 算力与模型（对应本项目 AI 实验方向）
 
-- [Google AI Studio](https://aistudio.google.com/) — 免费调用 Gemini 3.5 Flash / Gemini 3 Flash / Gemma 4。Flash 免费层 5 次/分钟、20 次/天、25 万输入 token/分钟；Gemma 4 免费层 30 次/分钟、14400 次/天。
+- [Google AI Studio](https://aistudio.google.com/) — 免费调用 Gemini 3.5 Flash / Gemini 3 Flash / Gemma 4。Flash 免费层 5 次/分钟、20 次/天、25 万输入 token/分钟；Gemma 4 免费层 30 次/分钟、14400 次/天，**但仅 1.6 万输入 token/分钟**（长文本场景需按此上限设计）。
 - [OpenRouter 免费模型](https://openrouter.ai/models?q=free) — 聚合 DeepSeek R1/V3、Llama、Moonshot 等免费模型，OpenAI 兼容格式，有速率限制。
 - [Pollinations.AI](https://pollinations.ai/) — 免费文生图 + API，**无需注册、无需 API Key**。
 - [Gonka Broker](https://gonkabroker.com/) — OpenAI 兼容 API，跑在去中心化 GPU 网络上，每月 **100 万+ 免费 token**。

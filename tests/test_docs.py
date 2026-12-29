@@ -65,8 +65,22 @@ class DocsTest(unittest.TestCase):
 
     def test_upstream_star_snapshot_is_current(self):
         """Upstream star count snapshot must not silently go stale."""
-        self.assertIn("145k+ stars", self.guide)
+        self.assertIn("146k+ stars", self.guide)
+        self.assertNotIn("145k+ stars", self.guide)
         self.assertNotIn("144k+ stars", self.guide)
+
+    def test_database_free_tiers_match_vendor_pricing(self):
+        """Turso and Neon free tiers were corrected against official pricing on 2026-12-29."""
+        lines = self.guide.splitlines()
+        neon = next(line for line in lines if line.startswith("- [Neon]"))
+        turso = next(line for line in lines if line.startswith("- [Turso]"))
+        for expected in ("100 项目", "1GB Postgres 存储", "10 个分支", "100 CU-hours"):
+            self.assertIn(expected, neon, expected)
+        self.assertNotIn("0.5GB", neon)
+        for expected in ("5GB 总存储", "100 数据库", "5 亿行读", "1000 万行写", "3GB 同步"):
+            self.assertIn(expected, turso, expected)
+        for stale in ("9GB 总存储", "500 数据库", "10 亿行读"):
+            self.assertNotIn(stale, turso, stale)
 
     def test_security_link_resolves(self):
         readme = README.read_text(encoding="utf-8")

@@ -1,8 +1,8 @@
 # 免费开发者资源精选（中文）
 
 > 面向链上开发、RPC 监控、AI 实验与自动化研究的**免费层**速查表。
-> 数据来源：[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（145k+ stars，1600+ 贡献者，57 大类）。
-> 整理日期：2026-11-29；最近核验：2026-12-18（链接连通性复查，61 个链接全部可达）。免费额度会随时调整，**接入前请以厂商官网为准**。
+> 数据来源：[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（146k+ stars，1600+ 贡献者，57 大类）。
+> 整理日期：2026-11-29；最近核验：2026-12-29（原有 61 个链接 60 个 HTTP 200、1 个 429 限流，新增 2 个官网定价链接可达；Turso / Neon 额度按官网核对修正）。免费额度会随时调整，**接入前请以厂商官网为准**。
 
 ## 入选口径（沿用上游规则）
 
@@ -33,6 +33,8 @@
 > 核验说明（2026-12-08）：Oracle 条目按官方文档修正 —— Arm A1 免费额度为每月 1,500 OCPU·时 / 9,000 GB·时（约 2 OCPU + 12GB 内存，1–2 台），对象/归档存储共 20GB；此前“4 核 / 24GB、对象存储 10GB”的说法已过时。其他条目仍源自上游清单，额度请以厂商官网为准。
 >
 > 核验说明（2026-12-18）：Google AI Studio 的 Gemma 4 免费层补齐上游明确标注的 1.6 万输入 token/分钟上限（此前只列请求频次，易误判生成能力）；上游 star 数快照更新为 145k+（API 实测 145,855）。isitdownstatus.com 探测返回 429 属限流而非失效，链接可达。
+>
+> 核验说明（2026-12-29）：按 Turso 与 Neon 官方定价修正两处过时额度；上游 star 快照更新为 146k+（API 实测 146,666）。原有 61 个链接 60 个 HTTP 200（isitdownstatus.com 仍为 429 限流），新增 2 个官方定价链接均已核验可达。
 
 ## 二、AI 算力与模型（对应本项目 AI 实验方向）
 
@@ -73,8 +75,8 @@
 ## 五、数据库与存储（对应 `airdrop-tracker`、数据落盘）
 
 - [Supabase](https://supabase.com) — 开源 Firebase 替代，认证 + 实时数据库 + 对象存储免费层。
-- [Neon](https://neon.com) — Serverless Postgres，每项目 0.5GB、100 项目、每项目每月 100 CU-hours，自动缩容到 0。
-- [Turso](https://turso.tech/) — 边缘 SQLite，永久免费 9GB 总存储 / 500 数据库 / 每月 10 亿行读。
+- [Neon](https://neon.com) — Serverless Postgres，永久免费：100 项目、每项目 1GB Postgres 存储（总计 20GB）、10 个分支 / 项目、每项目每月 100 CU-hours，闲置自动缩容到 0（[官方定价](https://neon.com/pricing) 2026-12-29 核验）。
+- [Turso](https://turso.tech/) — 边缘 SQLite，永久免费：5GB 总存储 / 100 数据库 / 每月 5 亿行读 + 1000 万行写 + 3GB 同步（[官方定价](https://turso.tech/pricing) 2026-12-29 核验）。
 - [Upstash](https://upstash.com/) — Serverless Redis，每月 50 万命令，256MB。
 - [Tigris](https://www.tigrisdata.com/) — S3 兼容对象存储，**零出网费**，5GB + 每月 1 万写 / 10 万读，无需信用卡。
 - [Pinata IPFS](https://pinata.cloud) — 1GB IPFS 存储 + API。

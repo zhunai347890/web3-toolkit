@@ -3,6 +3,15 @@
 All notable changes to this project are documented here.
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) style.
 
+## [0.2.4] - 2026-12-29
+
+### Fixed
+- `docs/FREE-TIERS-CN.md`: corrected Turso Free tier against official pricing (5GB total storage / 100 databases / 500M monthly row reads + 10M writes + 3GB syncs; the previous 9GB / 500 databases / 1B reads figure was outdated), and Neon Free tier per-project Postgres storage (1GB, not 0.5GB; plus 10 branches/project noted).
+- Refreshed upstream star snapshot to 146k+ (GitHub API: 146,666) and recorded the 2026-12-29 verification.
+
+### Added
+- Regression test in `tests/test_docs.py` guarding the corrected Turso and Neon free-tier figures.
+
 ## [0.2.3] - 2026-12-18
 
 ### Fixed
